@@ -1,0 +1,27 @@
+/* Стили для экранов меньше 768px (телефоны и планшеты) */
+@media (max-width: 768px) {
+    .container { 
+        flex-direction: column; /* Если используешь flex, блоки встанут в колонку */
+        padding: 10px;
+    }
+
+    .left, .right {
+        width: 100%; /* Блоки займут всю ширину экрана */
+        text-align: center;
+    }
+
+    .left img {
+        max-width: 80%; /* Картинка айфона не будет вылезать за края */
+        height: auto;
+    }
+
+    .model-btn {
+        width: 100%; /* Кнопки выбора модели станут большими и удобными для нажатия пальцем */
+        margin-bottom: 10px;
+    }
+
+    .circle {
+        justify-content: center; /* Центрируем кнопки цветов */
+        gap: 15px;
+    }
+}
